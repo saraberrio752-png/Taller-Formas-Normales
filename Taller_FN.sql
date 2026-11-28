@@ -16,8 +16,8 @@ De lo contrario, se repiten datos, como el nombre del país en cada intérprete,
 
 BCNF: No cumple, la BCNF exige que todo determinante sea llave de la tabla. Un determinante es la columna que permite averiguar el valor de otras.
 IdInterprete, IdCancion e IdPais son determinantes, ya que con IdInterprete se puede encontrar el NombreInterprete y el IdPais; con IdCancion 
-encontramos TituloCancion e Idiomas; con IdPais encontramos  Pais. IdInterprete e IdCancion forman la clave compuesta de la tabla,pero cada uno por
-si solo es solo una parte de ella; IdPais es un atributo no una clave que no forma parte de la clave. Solo (IdInterprete, IdCancion) es clave compuesta.
+encontramos TituloCancion e Idiomas; con IdPais encontramos  Pais. IdInterprete e IdCancion forman la clave compuesta de la tabla, pero cada uno por
+si solo es solo una parte de ella; IdPais es un atributo no clave que no forma parte de la clave. Solo (IdInterprete, IdCancion) es clave compuesta.
 Por lo tanto, existen determinantes que no son llave y la tabla no cumple la BCNF. Para solucionarlo se debe sacar el determinante que no es llave junto
 a lo que determina, y crear su propia tabla donde sea la clave primaria de esa tabla.
 
